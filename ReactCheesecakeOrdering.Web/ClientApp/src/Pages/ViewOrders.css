@@ -1,0 +1,164 @@
+.orders-container {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.orders-card {
+    background: linear-gradient(
+        135deg,
+        #fff8f0 0%,
+        #f7e6ca 50%,
+        #e8c39e 100%
+    );
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(139, 94, 60, 0.2);
+}
+
+.orders-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.orders-header h1 {
+    color: #6b4226;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.orders-header p {
+    color: #8b5e3c;
+    margin: 0;
+}
+
+.orders-table {
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+.orders-table thead th {
+    background: #6b4226;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    padding: 15px;
+    border-color: #6b4226;
+}
+
+.orders-table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+    background-color: white;
+}
+
+.orders-table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.orders-table tbody tr:hover {
+    background-color: #fff8f0;
+}
+
+.orders-table tbody tr:hover td {
+    background-color: #fff8f0;
+}
+
+.orders-table td:nth-child(1) {
+    min-width: 250px;
+}
+
+.orders-table td:nth-child(3),
+.orders-table td:nth-child(4) {
+    max-width: 250px;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.order-link {
+    color: #6b4226;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.order-link:hover {
+    color: #8b5e3c;
+}
+
+.email-text {
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.price-column {
+    font-weight: 700;
+    color: #6b4226;
+}
+
+.loading-container {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cheesecake-spinner,
+.spinner-border {
+    width: 4rem;
+    height: 4rem;
+    color: #6b4226;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.empty-icon {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.empty-state h3 {
+    color: #6b4226;
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    color: #8b5e3c;
+    margin-bottom: 25px;
+}
+
+.create-order-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #6b4226;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.create-order-btn:hover {
+    background: #8b5e3c;
+    color: white;
+}
+
+.table-responsive {
+    width: 100%;
+}
+
+.btn-dark {
+    background: #6b4226;
+    border: none;
+}
+
+.btn-dark:hover {
+    background: #8b5e3c;
+}

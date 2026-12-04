@@ -1,0 +1,55 @@
+.success-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card {
+    background: linear-gradient(
+        135deg,
+        #fff8f0 0%,
+        #f7e6ca 50%,
+        #e8c39e 100%
+    );
+    padding: 50px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(139, 94, 60, 0.2);
+    max-width: 600px;
+}
+
+.success-icon {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.success-title {
+    color: #6b4226;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.success-message {
+    color: #8b5e3c;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.success-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #6b4226;
+    color: #fff8f0;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+    color: #fff8f0;
+    background: #8b5e3c;
+    transform: translateY(-3px);
+}
